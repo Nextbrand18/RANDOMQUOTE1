@@ -1,2 +1,3 @@
 docker build -t random-quote:1.1 .
 docker run <imageID>
+docker run -p 3000:3000 85a03c553d00
